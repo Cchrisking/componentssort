@@ -1,0 +1,21 @@
+{
+  "name": "pc",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Motherboard catalog React project",
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "start": "echo 'Install dependencies with npm install and then configure a bundler (e.g., webpack or parcel) to run the project.'",
+    "build": "echo 'Install dependencies and configure your bundler to build the project.'"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.4",
+    "vite": "^7.1.11"
+  }
+
+
+}

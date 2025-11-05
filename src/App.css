@@ -1,0 +1,42 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f9fa;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto; /* centers horizontally */
+  padding: 20px;
+  text-align: center;
+}
+
+input {
+  padding: 8px;
+  margin-bottom: 20px;
+  width: 300px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 auto;
+  background: white;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background: #343a40;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background: #f2f2f2;
+}

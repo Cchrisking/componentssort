@@ -1,0 +1,424 @@
+{
+  "motherboards": [
+    {
+      "name": "Gigabyte B850M FORCE WIFI6E V2",
+      "price": null,
+      "vcore_vrm": "8+2+2 phases digital PWM",
+      "pcie_x16": {
+        "slots": 2,
+        "version": "1x PCIe 5.0 x16, 1x PCIe 4.0 x4"
+      },
+      "m2_slots": {
+        "gen5": 1,
+        "gen4": 2,
+        "gen3": 0
+      },
+      "usb_ports": {
+        "usb3": 7,
+        "usb2": 6
+      },
+      "wifi": "WiFi 6E",
+      "lan": "Realtek 2.5GbE",
+      "color": null
+    },
+    {
+      "name": "Gigabyte B850 AORUS STEALTH ICE",
+      "price": null,
+      "vcore_vrm": "14+2+2 phases",
+      "pcie_x16": {
+        "slots": 2,
+        "version": "1x PCIe 5.0 x16, 1x PCIe 4.0 x4"
+      },
+      "m2_slots": {
+        "gen5": 2,
+        "gen4": 2,
+        "gen3": 0
+      },
+      "usb_ports": {
+        "usb3": 10,
+        "usb2": 8
+      },
+      "wifi": "WiFi 7",
+      "lan": "Realtek 5GbE",
+      "color": "White"
+    },
+    {
+      "name": "Gigabyte B850 EAGLE WIFI7 ICE",
+      "price": null,
+      "vcore_vrm": "8+2+2 phases",
+      "pcie_x16": {
+        "slots": 2,
+        "version": "1x PCIe 5.0 x16, 1x PCIe 4.0 x4"
+      },
+      "m2_slots": {
+        "gen5": 1,
+        "gen4": 2,
+        "gen3": 0
+      },
+      "usb_ports": {
+        "usb3": 8,
+        "usb2": 8
+      },
+      "wifi": "WiFi 7",
+      "lan": "Realtek 2.5GbE",
+      "color": "White"
+    },
+    {
+      "name": "Gigabyte B850 AI TOP",
+      "price": null,
+      "vcore_vrm": "16+2+2 phases",
+      "pcie_x16": {
+        "slots": 3,
+        "version": "2x PCIe 5.0 x16/x8, 1x PCIe 4.0 x2"
+      },
+      "m2_slots": {
+        "gen5": 2,
+        "gen4": 1,
+        "gen3": 0
+      },
+      "usb_ports": {
+        "usb3": 11,
+        "usb2": 8
+      },
+      "wifi": "WiFi 7",
+      "lan": "Dual 10GbE",
+      "color": null
+    },
+    {
+      "name": "Gigabyte B850 AORUS ELITE WIFI7",
+      "price": null,
+      "vcore_vrm": "14+2+2 phases",
+      "pcie_x16": {
+        "slots": 1,
+        "version": "1x PCIe 5.0 x16"
+      },
+      "m2_slots": {
+        "gen5": 1,
+        "gen4": 2,
+        "gen3": 0
+      },
+      "usb_ports": {
+        "usb3": 11,
+        "usb2": 8
+      },
+      "wifi": "WiFi 7",
+      "lan": "Realtek 2.5GbE",
+      "color": null
+    },
+    {
+      "name": "Gigabyte B850 AORUS ELITE WIFI7 ICE",
+      "price": null,
+      "vcore_vrm": "14+2+2 phases",
+      "pcie_x16": {
+        "slots": 1,
+        "version": "1x PCIe 5.0 x16"
+      },
+      "m2_slots": {
+        "gen5": 1,
+        "gen4": 2,
+        "gen3": 0
+      },
+      "usb_ports": {
+        "usb3": 11,
+        "usb2": 8
+      },
+      "wifi": "WiFi 7",
+      "lan": "Realtek 2.5GbE",
+      "color": "White"
+    },
+    {
+      "name": "Gigabyte B850 EAGLE WIFI6E",
+      "price": null,
+      "vcore_vrm": "8+2+2 phases",
+      "pcie_x16": {
+        "slots": 1,
+        "version": "1x PCIe 5.0 x16"
+      },
+      "m2_slots": {
+        "gen5": 1,
+        "gen4": 2,
+        "gen3": 0
+      },
+      "usb_ports": {
+        "usb3": 8,
+        "usb2": 8
+      },
+      "wifi": "WiFi 6E",
+      "lan": "Realtek 1GbE",
+      "color": null
+    },
+    {
+      "name": "Gigabyte B850 GAMING WIFI6",
+      "price": null,
+      "vcore_vrm": "6+2+2 phases",
+      "pcie_x16": {
+        "slots": 1,
+        "version": "1x PCIe 5.0 x16"
+      },
+      "m2_slots": {
+        "gen5": 1,
+        "gen4": 2,
+        "gen3": 0
+      },
+      "usb_ports": {
+        "usb3": 8,
+        "usb2": 8
+      },
+      "wifi": "WiFi 6",
+      "lan": "Realtek 1GbE",
+      "color": null
+    },
+    {
+      "name": "MSI B850 MLG Edition",
+      "price": null,
+      "vcore_vrm": "14+2+1 phases",
+      "pcie_x16": {
+        "slots": 2,
+        "version": "1x PCIe 5.0 x16, 1x PCIe 4.0 x4"
+      },
+      "m2_slots": {
+        "gen5": 2,
+        "gen4": 2,
+        "gen3": 0
+      },
+      "usb_ports": {
+        "usb3": 11,
+        "usb2": 8
+      },
+      "wifi": "WiFi 7",
+      "lan": "Realtek 5GbE",
+      "color": "Red/Black"
+    },
+    {
+      "name": "MSI MPG B850 EDGE TI WIFI",
+      "price": null,
+      "vcore_vrm": "14+2+1 phases",
+      "pcie_x16": {
+        "slots": 2,
+        "version": "1x PCIe 5.0 x16, 1x PCIe 4.0 x16"
+      },
+      "m2_slots": {
+        "gen5": 2,
+        "gen4": 2,
+        "gen3": 0
+      },
+      "usb_ports": {
+        "usb3": 11,
+        "usb2": 8
+      },
+      "wifi": "WiFi 7",
+      "lan": "Realtek 5GbE",
+      "color": "White/Silver"
+    },
+    {
+      "name": "MSI PRO B850 S WIFI6E",
+      "price": null,
+      "vcore_vrm": "12+2+1 phases",
+      "pcie_x16": {
+        "slots": 3,
+        "version": "1x PCIe 5.0 x16, 1x PCIe 4.0 x4, 1x PCIe 3.0 x1"
+      },
+      "m2_slots": {
+        "gen5": 1,
+        "gen4": 2,
+        "gen3": 0
+      },
+      "usb_ports": {
+        "usb3": 11,
+        "usb2": 8
+      },
+      "wifi": "WiFi 6E",
+      "lan": "Realtek 2.5GbE",
+      "color": "Black"
+    },
+    {
+      "name": "MSI MAG B850 TOMAHAWK MAX WIFI",
+      "price": null,
+      "vcore_vrm": "14+2+1 phases",
+      "pcie_x16": {
+        "slots": 3,
+        "version": "1x PCIe 5.0 x16, 1x PCIe 4.0 x4, 1x PCIe 3.0 x1"
+      },
+      "m2_slots": {
+        "gen5": 2,
+        "gen4": 2,
+        "gen3": 0
+      },
+      "usb_ports": {
+        "usb3": 11,
+        "usb2": 8
+      },
+      "wifi": "WiFi 7",
+      "lan": "Realtek 5GbE",
+      "color": "Black/Yellow-Green"
+    },
+    {
+      "name": "MSI B850 GAMING PRO WIFI6E",
+      "price": null,
+      "vcore_vrm": "12+2+1 phases",
+      "pcie_x16": {
+        "slots": 2,
+        "version": "1x PCIe 4.0 x16, 1x PCIe 4.0 x4"
+      },
+      "m2_slots": {
+        "gen5": 1,
+        "gen4": 1,
+        "gen3": 0
+      },
+      "usb_ports": {
+        "usb3": 11,
+        "usb2": 4
+      },
+      "wifi": "WiFi 6E",
+      "lan": "Realtek 2.5GbE",
+      "color": null
+    },
+    {
+      "name": "MSI B850 GAMING PLUS WIFI PZ",
+      "price": null,
+      "vcore_vrm": "12+2+1 phases",
+      "pcie_x16": {
+        "slots": 3,
+        "version": "1x PCIe 5.0 x16, 1x PCIe 4.0 x4, 2x PCIe 3.0 x1"
+      },
+      "m2_slots": {
+        "gen5": 1,
+        "gen4": 2,
+        "gen3": 0
+      },
+      "usb_ports": {
+        "usb3": 11,
+        "usb2": 8
+      },
+      "wifi": "WiFi 7",
+      "lan": "Realtek 5GbE",
+      "color": "Light Gray with Emerald"
+    },
+    {
+      "name": "MSI B850 GAMING PLUS WIFI",
+      "price": null,
+      "vcore_vrm": "12+2+1 phases",
+      "pcie_x16": {
+        "slots": 3,
+        "version": "1x PCIe 5.0 x16, 1x PCIe 4.0 x4, 2x PCIe 3.0 x1"
+      },
+      "m2_slots": {
+        "gen5": 1,
+        "gen4": 2,
+        "gen3": 0
+      },
+      "usb_ports": {
+        "usb3": 11,
+        "usb2": 8
+      },
+      "wifi": "WiFi 7",
+      "lan": "Realtek 5GbE",
+      "color": null
+    },
+    {
+      "name": "ASRock B850 LiveMixer WiFi",
+      "price": null,
+      "vcore_vrm": "14+2+1 phases",
+      "pcie_x16": {
+        "slots": 3,
+        "version": "1x PCIe 5.0 x16, 2x PCIe 4.0 x16"
+      },
+      "m2_slots": {
+        "gen5": 1,
+        "gen4": 2,
+        "gen3": 0
+      },
+      "usb_ports": {
+        "usb3": 11,
+        "usb2": 12
+      },
+      "wifi": "WiFi 7",
+      "lan": "Realtek 2.5GbE",
+      "color": null
+    },
+    {
+      "name": "ASRock B850 Pro RS WiFi",
+      "price": null,
+      "vcore_vrm": "14+2+1 phases",
+      "pcie_x16": {
+        "slots": 2,
+        "version": "1x PCIe 5.0 x16, 1x PCIe 4.0 x16"
+      },
+      "m2_slots": {
+        "gen5": 1,
+        "gen4": 2,
+        "gen3": 1
+      },
+      "usb_ports": {
+        "usb3": 11,
+        "usb2": 10
+      },
+      "wifi": "WiFi 6E",
+      "lan": "Realtek 2.5GbE",
+      "color": null
+    },
+    {
+      "name": "ASRock B850 Pro-A WiFi",
+      "price": null,
+      "vcore_vrm": "14+2+1 phases",
+      "pcie_x16": {
+        "slots": 2,
+        "version": "1x PCIe 5.0 x16, 1x PCIe 4.0 x16"
+      },
+      "m2_slots": {
+        "gen5": 1,
+        "gen4": 2,
+        "gen3": 1
+      },
+      "usb_ports": {
+        "usb3": 9,
+        "usb2": 9
+      },
+      "wifi": "WiFi 6E",
+      "lan": "Realtek 2.5GbE",
+      "color": null
+    },
+    {
+      "name": "ASRock B850 Challenger WiFi White",
+      "price": null,
+      "vcore_vrm": "12+2+1 phases",
+      "pcie_x16": {
+        "slots": 4,
+        "version": "1x PCIe 5.0 x16, 1x PCIe 4.0 x16, 2x PCIe 4.0 x1"
+      },
+      "m2_slots": {
+        "gen5": 1,
+        "gen4": 1,
+        "gen3": 0
+      },
+      "usb_ports": {
+        "usb3": 11,
+        "usb2": 8
+      },
+      "wifi": "WiFi 7",
+      "lan": "Realtek 2.5GbE",
+      "color": "White"
+    },
+    {
+      "name": "ASRock B850 Steel Legend WiFi",
+      "price": null,
+      "vcore_vrm": "14+2+1 phases",
+      "pcie_x16": {
+        "slots": 2,
+        "version": "1x PCIe 5.0 x16, 1x PCIe 4.0 x16"
+      },
+      "m2_slots": {
+        "gen5": 1,
+        "gen4": 3,
+        "gen3": 0
+      },
+      "usb_ports": {
+        "usb3": 12,
+        "usb2": 8
+      },
+      "wifi": "WiFi 7",
+      "lan": "Realtek 2.5GbE",
+      "color": "White/Silver"
+    }
+  ]
+}
